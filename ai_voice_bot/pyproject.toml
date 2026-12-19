@@ -17,5 +17,5 @@ dependencies = [
 ai-voice-bot = "ai_voice_bot.app:main"
 
 [build-system]
-requires = ["setuptools>=61.0", "wheel"]
+requires = ["setuptools>=84.2.1", "wheel"]
 build-backend = "setuptools.build_meta"
