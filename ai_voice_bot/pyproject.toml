@@ -9,7 +9,7 @@ dependencies = [
     "uvicorn>=0.23.0",
     "twilio>=9,<10",
     "python-multipart>=0.0.20",
-    "openai>=1.0.0",
+    "openai>=3.71.0",
     "python-dotenv>=1.0.0"
 ]
 
