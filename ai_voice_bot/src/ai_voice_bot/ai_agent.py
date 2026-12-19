@@ -1,12 +1,10 @@
 import os
 
-import openai
-
-openai.api_key = os.getenv("OPENAI_API_KEY", "")
+from openai import OpenAI
 
 
 def generate_response(prompt: str) -> str:
-    if not openai.api_key:
+    if not os.getenv("OPENAI_API_KEY"):
         return "AI is not configured. Please set OPENAI_API_KEY."
 
     messages = [
@@ -15,8 +13,8 @@ def generate_response(prompt: str) -> str:
     ]
 
     try:
-        completion = openai.ChatCompletion.create(
-            model="gpt-3.5-turbo",
+        completion = OpenAI(timeout=15, max_retries=0).chat.completions.create(
+            model=os.getenv("OPENAI_MODEL", "gpt-4o-mini"),
             messages=messages,
             max_tokens=150,
             temperature=0.7,

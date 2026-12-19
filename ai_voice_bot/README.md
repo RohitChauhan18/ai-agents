@@ -26,7 +26,8 @@ python -m uvicorn ai_voice_bot.app:app --reload
 ```
 
 4. Expose your local server to the internet with a tool like `ngrok`.
-5. Configure your Twilio phone number webhook to `POST` to `/voice`.
+5. Set `TWILIO_PUBLIC_URL` to the public HTTPS origin (for example `https://voice.example.org`) without a path. Set `TWILIO_AUTH_TOKEN` to the matching account token and restart the server. Both endpoints reject unsigned requests.
+6. Configure your Twilio phone number webhook to `POST` to `/voice`.
 
 ## Environment variables
 

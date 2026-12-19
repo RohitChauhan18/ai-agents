@@ -1,0 +1,10 @@
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/ai_voice_bot"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "pip"
+    directory: "/code_review_agent"
+    schedule:
+      interval: "weekly"

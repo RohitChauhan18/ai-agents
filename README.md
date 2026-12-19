@@ -1,4 +1,4 @@
-# AI Agent Workspace
+# Python code reviewer and voice assistant
 
 This workspace contains two independent Python agent projects:
 
@@ -8,7 +8,7 @@ This workspace contains two independent Python agent projects:
 
 2. `ai_voice_bot`
    - A voice calling assistant scaffold using Twilio and OpenAI.
-   - Uses FastAPI for webhooks and TwiML for call flow.
+   - Verifies Twilio signatures before processing speech. See the [webhook setup](ai_voice_bot/README.md) for the required HTTPS origin.
 
 ## Projects
 
