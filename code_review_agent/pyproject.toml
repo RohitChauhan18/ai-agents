@@ -5,7 +5,7 @@ description = "A CLI code review agent for local git diffs and files."
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
-    "rich>=13.0.0"
+    "rich>=15.0.0"
 ]
 
 [project.scripts]
